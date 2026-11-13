@@ -1,0 +1,44 @@
+{
+  "paper_width_mm": 30.0,
+  "paper_height_mm": 20.0,
+  "vertical_padding_mm": 1.0,
+  "label_layout": {
+    "merchant": {
+      "x": 0.38,
+      "y": 2.49,
+      "size": 9,
+      "bold": true,
+      "font": "黑体",
+      "align": "auto",
+      "line_spacing": 0.5
+    },
+    "nickname": {
+      "x": 1.35,
+      "y": 7.57,
+      "size": 6,
+      "bold": true,
+      "font": "微软雅黑",
+      "align": "auto",
+      "line_spacing": 0.3
+    },
+    "content": {
+      "x": 1.45,
+      "y": 11.57,
+      "size": 6,
+      "bold": true,
+      "font": "微软雅黑",
+      "align": "auto",
+      "line_spacing": 0.5
+    },
+    "time": {
+      "x": 1.39,
+      "y": 16.19,
+      "size": 5,
+      "bold": true,
+      "font": "黑体",
+      "align": "auto",
+      "line_spacing": 0.2
+    }
+  },
+  "merchant": "乌拉乌拉助手"
+}

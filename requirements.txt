@@ -1,0 +1,10 @@
+PyQt6>=6.5
+pywin32>=306        # 热敏小票机 ESC/POS 直发 (仅 Windows)
+qrcode>=7.4         # 可选: 小票预览绘制真二维码
+openpyxl>=3.1       # 可选: 导出 .xlsx
+requests>=2.31      # 抖音网页版连接
+websocket-client>=1.7
+betterproto==2.0.0b6
+mini-racer>=0.12.4  # 运行抖音网页端签名脚本，无需安装 npm
+playwright>=1.56    # 用真实 Chromium 登录并监听直播间 WebSocket
+pillow>=10.0        # 40×30mm 标签渲染与静默驱动打印
