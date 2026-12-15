@@ -28,6 +28,12 @@
 
 6. **权利方通知**：如相关权利方认为本项目内容存在不当之处，请通过 GitHub Issues 联系，作者将及时核实并处理或移除相关内容。
 
+## 许可证
+
+除第三方组件外，本项目采用 GNU Affero General Public License v3.0（AGPL-3.0）开源，完整协议文本见根目录 [LICENSE](LICENSE)。
+
+使用、修改或再分发本项目（包括作为网络服务向他人提供）时，请遵守 AGPL-3.0 的源码公开与保留声明等义务。
+
 ## 第三方组件
 
 `vendor/DouyinLiveWebFetcher` 及打包目录中的同名副本来自 [saermart/DouyinLiveWebFetcher](https://github.com/saermart/DouyinLiveWebFetcher)，采用 GNU Affero General Public License v3.0（AGPL-3.0）。其原始 `LICENSE` 与 `NOTICE.md` 已保留，使用或再分发时请遵守对应协议。
