@@ -1,0 +1,28 @@
+# 运行期数据（含抖音登录会话 Cookie 与打印日志）
+/data/
+/logs/
+/output_file/data/
+/output_file/logs/
+
+# 本地 IDE / 工具缓存
+/.idea/
+/.workbuddy/
+/.vscode/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# 虚拟环境与打包临时产物
+/.venv/
+/.venv-mac/
+/build/
+/dist/
+/mac_build/_tmp/
+/mac_build/output/
+*.spec
+
+# 本地打包/导出压缩包与环境密钥
+/HouHouAI_mac_src.zip
+.env
+.env.*

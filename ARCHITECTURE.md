@@ -186,8 +186,8 @@ python -m playwright install chromium
 python main.py
 ```
 
-> 说明：本项目开发机用的 Python 是 `D:\Python\python3.12.9\python.exe`（已装好全部依赖）。
-> 若用系统默认 Python 报 `No module named 'PyQt6'`，请先 `pip install -r requirements.txt` 或用上面的解释器。
+> 说明：推荐使用 Python 3.12 虚拟环境并安装全部依赖。
+> 若报 `No module named 'PyQt6'`，请先执行 `pip install -r requirements.txt`，或确认使用了正确的 Python 解释器。
 
 ### 打包
 
@@ -240,7 +240,7 @@ python main.py
 
 ```bash
 # 用已装好依赖的解释器
-D:/Python/python3.12.9/python.exe -c "..."   # 或写个临时脚本
+python -c "..."   # 或写个临时脚本
 ```
 
 GUI 冒烟测试用 Qt 的 offscreen 平台，无需真实屏幕：
